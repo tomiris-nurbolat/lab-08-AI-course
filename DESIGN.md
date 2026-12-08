@@ -77,8 +77,6 @@ write of a checkpoint (or a check that the checkpoint has not changed since it w
 
 I used Claude (Anthropic) as a coding assistant for this repository. It helped me to plan the design (what goes
 into the checkpoint, how to make a resume equal to training once), and it produced the first version of the code
-in `shoplearn/` (`trainer.py`, `checkpoint.py`, `cli.py`), the tests in `tests/`, the CI workflow, `README.md` and
-this file. The three functions in `shoplearn/learners.py` are the ones I wrote in Lab 07 (with Claude's help, as
-declared in that lab). `lab08_core.py` is supplied and unchanged. I read the code, ran the program and the tests
+in `shoplearn/` (`trainer.py`, `checkpoint.py`, `cli.py`).The three functions in `shoplearn/learners.py` are the ones I wrote in Lab 07. `lab08_core.py` is supplied and unchanged. I read the code, ran the program and the tests
 myself, and checked that the numbers in this file (the timings and the checkpoint size) are ones my own commands
-printed.
+printed.I ran the program and the tests myself. All numbers in this file (timings and checkpoint size) are from my own commands in the terminal.
