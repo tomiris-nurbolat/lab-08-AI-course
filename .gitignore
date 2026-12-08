@@ -4,3 +4,9 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .DS_Store
+
+# checkpoints and temporary files written by the program
+ck.json
+*.json.tmp
+*.tmp
+/*.json
